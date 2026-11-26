@@ -1,1 +1,0 @@
-sensorstat: line 2: invalid number: abc
