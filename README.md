@@ -1,5 +1,81 @@
 # sensorstat
 
+## Overview
+
+sensorstat is a Python command-line tool for analyzing numerical data obtained from sensors.
+
+It reads numerical data from standard input and calculates the following statistical information:
+
+- Number of data points
+- Minimum value
+- Maximum value
+- Mean
+- Median
+- Population standard deviation
+
+## Requirements
+
+- Python 3.10 or later
+
+## Installation
+
+Clone the repository from GitHub.
+
+```bash
+git clone https://github.com/Gripen-628/sensorstat.git
+cd sensorstat
+```
+
+Create and activate a virtual environment.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install sensorstat.
+
+```bash
+python -m pip install -e .
+```
+
+## Usage
+
+Enter one numerical value per line through standard input.
+
+```bash
+printf "10\n20\n30\n40\n50\n" | sensorstat
+```
+
+Output:
+
+```text
+Count: 5
+Min: 10
+Max: 50
+Mean: 30
+Median: 30
+StdDev: 14.1421
+```
+
+Blank lines are ignored.
+
+If invalid data or empty input is provided, an error message is displayed on standard error.
+
+## Testing
+
+Run the following command to execute the tests.
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## License
+
+This project is licensed under the BSD 3-Clause License.
+
+See the LICENSE file for details.
+
 ## 概要
 
 sensorstatは、センサーなどから取得した数値データを
@@ -24,7 +100,7 @@ sensorstatは、センサーなどから取得した数値データを
 GitHubからリポジトリを取得します。
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sensorstat.git
+git clone https://github.com/Gripen-628/sensorstat.git
 cd sensorstat
 ```
 
